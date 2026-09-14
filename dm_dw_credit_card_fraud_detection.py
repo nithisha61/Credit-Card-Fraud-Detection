@@ -30,7 +30,7 @@ RND = 42
 # ===========================================
 # 1️⃣ Load balanced dataset
 # ===========================================
-df = pd.read_csv("/content/train_balanced_2000_2000.csv")
+df = pd.read_csv("train_balanced_2000_2000.csv")
 print("Initial dataset shape:", df.shape)
 print(df['Class'].value_counts())
 
